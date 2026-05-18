@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Syne', sans-serif;
+
+  --color-brand-50: #f2f8fc;
+  --color-brand-100: #e2eff8;
+  --color-brand-200: #cae0f2;
+  --color-brand-300: #a3cae9;
+  --color-brand-400: #75abdd;
+  --color-brand-500: #538dd1;
+  --color-brand-600: #3f72c1;
+  --color-brand-700: #345eab;
+  --color-brand-800: #2e4e8d;
+  --color-brand-900: #294372;
+  --color-brand-950: #1b2a4a;
+
+  --color-hot-500: #ff4d4d;
+  --color-cold-500: #00d4ff;
+
+  --animate-marquee: marquee 25s linear infinite;
+
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-100%); }
+  }
+}
+
+:root {
+  --bg-color: #050505;
+  --text-color: #f5f5f5;
+}
+
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+body {
+  background-color: #050505;
+  color: #f5f5f5;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  cursor: none;
+}
+
+::selection {
+  background-color: var(--color-brand-500);
+  color: white;
+}
+
+/* Hide default cursor on interactive elements */
+a, button, input, select, textarea {
+  cursor: none !important;
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+  color: transparent;
+}
+.text-stroke-hover:hover {
+  -webkit-text-stroke: 1px transparent;
+  color: #fff;
+}
